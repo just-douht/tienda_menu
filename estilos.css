@@ -1,0 +1,51 @@
+ .principal {
+    display: flex;
+    flex-direction: row;
+    align-items: right;
+    gap: 20px ;
+  }  
+
+  .principal img{
+    width: 700;
+  }
+
+  .boton {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #00b5fd;
+    color: rgb(255, 255, 255);
+    border-radius: 6px;
+  }
+
+  .botonn {
+    width: fit-content;
+    margin-left: auto;
+    display: block;
+    padding: 10px 20px;
+    text-align: right;
+    background-color: #00b5fd;
+    color: rgb(255, 255, 255);
+    border-radius: 6px;
+  }
+
+  #mitienda {
+    font-size: 4rem;
+    text-align: center;
+    color: rgb(255, 255, 255);
+  }
+
+  body {
+  background-color: #1e293b; 
+  }
+
+  .text {
+    font-size: 2rem;
+    text-align: center;
+    color: rgb(255, 255, 255);
+  }
+
+  .textt {
+    font-size: 20px;
+    text-align: justify;
+    color: rgb(255, 255, 255);
+  }
